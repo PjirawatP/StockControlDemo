@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env
+.env.*
+
+# Logs
+*.log
+
+# Tests
+tests/
+coverage/
+
+# VCS
+.git
+.gitignore
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Docker
+Dockerfile
+docker-compose.yml
